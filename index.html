@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SRKRians United — Student Awareness &amp; Support Platform</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- ===========================
+       NAVBAR
+  ============================ -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">📢</span> SRKRians United
+            </a>
+
+            <!-- Hamburger (mobile) -->
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#email-section">Send Email</a></li>
+                <li><a href="#safety">Safety Rules</a></li>
+                <li>
+                    <a href="https://t.me/srkriansunited" target="_blank" rel="noopener noreferrer"
+                        class="nav-btn">Join Telegram</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ===========================
+       HERO / LANDING SECTION
+  ============================ -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <p class="hero-badge animate-fade-up">🎓 Student Awareness &amp; Support Platform</p>
+            <h1 class="hero-title animate-fade-up delay-1">
+                <span class="highlight">SRKRians</span> United
+            </h1>
+            <p class="hero-desc animate-fade-up delay-2">
+                This platform empowers every student to raise concerns about the <strong>retrospective fee
+                    revision</strong>
+                implemented without prior notice. Students can send a formal, respectful inquiry to the relevant
+                authorities — quickly,
+                safely, and with full transparency.
+            </p>
+            <div class="hero-actions animate-fade-up delay-3">
+                <button class="btn btn-primary" onclick="sendEmailToAll()">
+                    ✉️ Send Email Now
+                </button>
+                <a href="https://t.me/srkriansunited" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-outline">
+                    💬 Join Telegram
+                </a>
+                <a href="https://whatsapp.com/channel/0029VbBq3E32ZjCk2G2GkK3Q" target="_blank" rel="noopener noreferrer"
+                    class="btn" style="border: 2px solid #25D366; color: #25D366;">
+                    💬 Join WhatsApp
+                </a>
+            </div>
+
+            <!-- Stats strip -->
+            <div class="stats-strip animate-fade-up delay-4">
+                <div class="stat">
+                    <strong id="recipient_count">12</strong>
+                    <span>Recipients</span>
+                </div>
+                <div class="stat">
+                    <strong>100%</strong>
+                    <span>Respectful &amp; Legal</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===========================
+       ABOUT THE ISSUE
+  ============================ -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">What's the Concern?</h2>
+            <p class="section-subtitle">
+                Understanding the fee revision matter and student rights.
+            </p>
+
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="card animate-on-scroll">
+                    <div class="card-icon">💰</div>
+                    <h3>Retrospective Fee Revision</h3>
+                    <p>
+                        A fee revision has been implemented for currently enrolled students
+                        without prior notice. Students seek clarity on whether this follows
+                        AICTE and APSCHE guidelines.
+                    </p>
+                </div>
+                <!-- Card 2 -->
+                <div class="card animate-on-scroll">
+                    <div class="card-icon">📜</div>
+                    <h3>Our Rights</h3>
+                    <p>
+                        As per AICTE regulations and the Supreme Court guidelines, fee
+                        revisions must follow due process, be transparent, and not be applied
+                        retrospectively to existing students.
+                    </p>
+                </div>
+                <!-- Card 3 -->
+                <div class="card animate-on-scroll">
+                    <div class="card-icon">🤝</div>
+                    <h3>Collective Voice</h3>
+                    <p>
+                        This platform provides a structured, respectful, and legal channel to
+                        communicate concerns — sending formal inquiries to the relevant authorities
+                        for guidance.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===========================
+       EMAIL SENDER SECTION
+  ============================ -->
+    <section class="section section-alt" id="email-section">
+        <div class="container">
+            <h2 class="section-title">📧 Send Your Inquiry</h2>
+            <p class="section-subtitle">
+                A pre-written formal inquiry is ready — just hit send!
+            </p>
+
+            <div class="email-form-card animate-on-scroll">
+                <form id="emailForm" onsubmit="return false;">
+                    <!-- Subject -->
+                    <div class="form-group">
+                        <label for="emailSubject">Email Subject</label>
+                        <input type="text" id="emailSubject"
+                            value="Request for Clarification and Intervention Regarding Retrospective Tuition Fee Collection Affecting 8000+ Students" />
+                    </div>
+
+                    <!-- Body -->
+                    <div class="form-group">
+                        <label for="emailBody">Email Body <small>(editable)</small></label>
+                        <textarea id="emailBody" rows="18">Respected Sir/Madam,
+
+I am writing to bring to your attention a serious issue affecting students of Sagi Rama Krishnam Raju Engineering College, Bhimavaram.
+
+At the time of admission, the annual tuition fee for our batch was clearly specified as ₹77,000 per year, and students have already paid the full fee for the completed academic years as per the prescribed structure.
+
+Recently, the college issued a circular revising the annual tuition fee to ₹1,05,000 and is now demanding that currently enrolled students pay an additional "balance fee" for previous academic years that were already completed and fully paid.
+
+This effectively results in a retrospective fee increase of ₹28,000 per past year, placing an unexpected financial burden on students and their families.
+
+Our institution has more than 8000+ students, and this decision impacts a large number of middle-class and economically constrained families.
+
+We respectfully request your kind intervention to:
+
+• Clarify whether retrospective fee collection for already paid academic years is legally permitted
+• Verify whether this fee revision has proper approval from AICTE/APSCHE/Fee Regulatory authorities
+• Ensure protection of students from unfair or non-transparent fee practices
+
+We wish to emphasize that our approach is completely peaceful, respectful, and lawful. We are only seeking fairness, transparency, and protection of student rights.
+
+We sincerely request your support and guidance in resolving this matter.
+
+Thank you for your time and consideration.
+
+Respectfully,
+A Concerned Student
+SRKR Engineering College</textarea>
+                    </div>
+
+                    <!-- Officials Dropdown Section -->
+
+
+
+
+                    <!-- Action button -->
+                    <div class="email-actions">
+                        <button type="button" class="btn btn-primary btn-lg" onclick="sendEmailToAll()">
+                            🚀 Send Email to All
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- ===========================
+       SAFETY RULES
+  ============================ -->
+    <section class="section" id="safety">
+        <div class="container">
+            <h2 class="section-title">⚠️ Safety &amp; Guidelines</h2>
+            <p class="section-subtitle">
+                We are stronger when we stay disciplined. Follow these rules at all times.
+            </p>
+
+            <div class="safety-grid animate-on-scroll">
+                <div class="safety-card safe">
+                    <div class="safety-icon">✅</div>
+                    <h4>Stay Respectful</h4>
+                    <p>Always use polite and professional language in every communication.</p>
+                </div>
+                <div class="safety-card safe">
+                    <div class="safety-icon">✅</div>
+                    <h4>Only Facts</h4>
+                    <p>Share only verified, factual information. Avoid rumors and exaggeration.</p>
+                </div>
+                <div class="safety-card safe">
+                    <div class="safety-icon">✅</div>
+                    <h4>Peaceful Approach</h4>
+                    <p>Our movement is 100% legal and peaceful. Follow all laws and regulations.</p>
+                </div>
+                <div class="safety-card danger">
+                    <div class="safety-icon">🚫</div>
+                    <h4>No Abuse or Threats</h4>
+                    <p>Never use abusive language, threats, or personal attacks against anyone.</p>
+                </div>
+                <div class="safety-card danger">
+                    <div class="safety-icon">🚫</div>
+                    <h4>No Misinformation</h4>
+                    <p>Do not spread unverified claims. Double-check everything before sharing.</p>
+                </div>
+                <div class="safety-card safe">
+                    <div class="safety-icon">✅</div>
+                    <h4>Protect Privacy</h4>
+                    <p>Do not share personal details of others without their explicit consent.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===========================
+       FOOTER
+  ============================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>📢 SRKRians United</h3>
+                    <p>Student Awareness &amp; Support Platform</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#email-section">Send Email</a>
+                    <a href="#safety">Safety Rules</a>
+                    <a href="https://t.me/srkriansunited" target="_blank" rel="noopener noreferrer">Telegram</a>
+                    <a href="https://whatsapp.com/channel/0029VbBq3E32ZjCk2G2GkK3Q" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                    <a href="mailto:srkriansunited@gmail.com">Contact Us @email</a>
+                </div>
+                
+            </div>
+            <div class="footer-bottom">
+                <p>
+                    Made with ❤️ by SRKRIANS &bull; This is a peaceful, student-led
+                    awareness initiative &bull; &copy; 2026
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast notification container -->
+    <div id="toast" class="toast" role="alert" aria-live="assertive"></div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
