@@ -26,8 +26,6 @@ const ALL_RECIPIENTS = [
 
 document.getElementById("recipient_count").textContent = ALL_RECIPIENTS.length;
 
-
-
 // -----------------------------------------------
 // 2. DEFAULT EMAIL TEMPLATE
 //    Stored so we can reset the form if needed.
@@ -37,27 +35,23 @@ const DEFAULT_SUBJECT =
 
 const DEFAULT_BODY = `Respected Sir/Madam,
 
-I am writing to bring to your attention a serious issue affecting students of Sagi Rama Krishnam Raju Engineering College, Bhimavaram.
+I am writing to bring to your attention a serious concern affecting students of Sagi Rama Krishnam Raju Engineering College, Bhimavaram.
 
-At the time of admission, the annual tuition fee for our batch was clearly specified as ₹77,000 per year, and students have already paid the full fee for the completed academic years as per the prescribed structure.
+At the time of admission, the annual tuition fee for our batch was communicated as ₹77,000 per year, and students have already paid the full fee for the completed academic years as per the structure in force at that time.
 
-Recently, the college issued a circular revising the annual tuition fee to ₹1,05,000 and is now demanding that currently enrolled students pay an additional "balance fee" for previous academic years that were already completed and fully paid.
+Subsequently, G.O.Ms.No.118 dated 24-12-2025 fixed the annual tuition fee at ₹1,05,000 for the block period 2023–24 to 2025–26. While we understand that this is the approved fee, the college is now demanding additional payment for previous academic years that were already completed and fully paid.
 
-This effectively results in a retrospective fee increase of ₹28,000 per past year, placing an unexpected financial burden on students and their families.
+This results in retrospective collection of ₹28,000 per past year, creating unexpected financial strain for many families.
 
-Our institution has more than 8000+ students, and this decision impacts a large number of middle-class and economically constrained families.
+We respectfully seek clarification on:
 
-We respectfully request your kind intervention to:
+• Whether retrospective recovery of revised tuition fee for already completed and fully paid academic years is legally permissible
+• Whether students admitted under a previously communicated fee structure are entitled to protection
+• What formal grievance mechanism is available for affected students
 
-• Clarify whether retrospective fee collection for already paid academic years is legally permitted
-• Verify whether this fee revision has proper approval from AICTE/APSCHE/Fee Regulatory authorities
-• Ensure protection of students from unfair or non-transparent fee practices
+We emphasize that our approach is peaceful, respectful, and lawful. We seek only transparency and proper clarification in implementation.
 
-We wish to emphasize that our approach is completely peaceful, respectful, and lawful. We are only seeking fairness, transparency, and protection of student rights.
-
-We sincerely request your support and guidance in resolving this matter.
-
-Thank you for your time and consideration.
+Thanking you.
 
 Respectfully,
 A Concerned Student
